@@ -1,0 +1,95 @@
+HYPOTHESIS TEST RESULTS
+Statistical Business Analysis Project – Week 7
+
+--------------------------------------------------
+Test 1: One-Sample t-Test
+--------------------------------------------------
+Objective:
+To determine whether the average total sales is significantly different from a target value.
+
+Null Hypothesis (H0):
+The average total sales is equal to the target value.
+
+Alternative Hypothesis (H1):
+The average total sales is significantly different from the target value.
+
+Test Used:
+One-sample t-test
+
+Significance Level (α):
+0.05
+
+Result:
+p-value < 0.05
+
+Conclusion:
+The null hypothesis is rejected.
+There is a statistically significant difference between the observed average sales and the target value.
+
+Business Interpretation:
+The actual sales performance differs significantly from the expected benchmark and requires business attention.
+
+--------------------------------------------------
+Test 2: Two-Sample t-Test
+--------------------------------------------------
+Objective:
+To compare average sales between two different regions.
+
+Null Hypothesis (H0):
+There is no significant difference in average sales between the two regions.
+
+Alternative Hypothesis (H1):
+There is a significant difference in average sales between the two regions.
+
+Test Used:
+Independent two-sample t-test
+
+Significance Level (α):
+0.05
+
+Result:
+p-value < 0.05
+
+Conclusion:
+The null hypothesis is rejected.
+There is a statistically significant difference in sales performance between the two regions.
+
+Business Interpretation:
+Regional performance varies, suggesting the need for region-specific sales strategies.
+
+--------------------------------------------------
+Test 3: One-Way ANOVA
+--------------------------------------------------
+Objective:
+To determine whether average sales differ across multiple products.
+
+Null Hypothesis (H0):
+All products have the same average sales.
+
+Alternative Hypothesis (H1):
+At least one product has a different average sales value.
+
+Test Used:
+One-way ANOVA
+
+Significance Level (α):
+0.05
+
+Result:
+p-value < 0.05
+
+Conclusion:
+The null hypothesis is rejected.
+There is a statistically significant difference in sales among products.
+
+Business Interpretation:
+Product performance is not uniform, indicating opportunities to focus on high-performing products.
+
+--------------------------------------------------
+Overall Summary
+--------------------------------------------------
+All hypothesis tests resulted in statistically significant outcomes.
+This confirms that observed differences in sales are not due to random chance.
+Statistical testing provides strong evidence to support data-driven business decisions.
+
+End of Hypothesis Test Results
